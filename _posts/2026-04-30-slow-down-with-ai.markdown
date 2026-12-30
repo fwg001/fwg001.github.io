@@ -10,7 +10,7 @@ It's easy to see the benefits of automating the tedious, routine production step
 
 ## Shift from execution to decision-making
 
-If AI makes the traditional production design/code process faster, then what do we gain with that time-savings? More time to go slow. The higher-value question becomes what to build, not just how to build it. Designers are skilled at deciding what to build, we call it discovery, research, wire-framing, and product strategy. These early-stage exploration skills become so much more important when production is so easy.
+If AI makes the traditional production design/code process faster, then what do we gain with that time savings? More time to go slow. The higher-value question becomes what to build, not just how to build it. Designers are skilled at deciding what to build, we call it discovery, research, wireframing, and product strategy. These early-stage exploration skills become so much more important when production is so easy.
 
 As we gain this new speed for doing, we should slow down and spend more time thinking. We get to expand our value in new territory by driving product vision, expanding cross-functional collaboration, and improving product quality.
 
